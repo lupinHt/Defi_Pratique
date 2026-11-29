@@ -1,4 +1,9 @@
-.card{
-    margin-left: 300px;
+.card_cont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
     margin-top: 300px;
+    border: solid black 2px;
+    padding: 50px;
 }
+
