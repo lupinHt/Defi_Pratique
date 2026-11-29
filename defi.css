@@ -1,9 +1,17 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .card_cont{
     display: flex;
     justify-content: center;
     align-items: center;
     margin-top: 300px;
-    border: solid black 2px;
+    border: solid rgb(38, 163, 168) 2px;
     padding: 50px;
+    width: 300px;
 }
 
